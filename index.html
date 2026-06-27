@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CGPA & SGPA Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Your Thala ezhuththu Calculator</h1>
+        <h3>Until next sem....🥀</h3>
+        <div class="card">
+
+
+            <div class="input-group">
+                <label for="prevCgpa">Previous CGPA</label>
+                <input type="number" id="prevCgpa" step="0.01" min="1" max="10"
+                    placeholder="Leave empty for first semester">
+            </div>
+
+            <div class="input-group">
+                <label for="prevCredits">Previous Credits</label>
+                <input type="number" id="prevCredits" placeholder="0">
+            </div>
+
+        </div>
+        <div class="card">
+
+            <h2>Current Semester Subjects</h2>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Grade</th>
+                        <th>Credit</th>
+                    </tr>
+                </thead>
+
+                <tbody id="subjectTable">
+
+                    <tr>
+
+                        <td>
+                            <select class="grade">
+                                <option value="">Select</option>
+                                <option value="10">O</option>
+                                <option value="9">A+</option>
+                                <option value="8">A</option>
+                                <option value="7">B+</option>
+                                <option value="6">B</option>
+                                <option value="5">C</option>
+                            </select>
+                        </td>
+
+                        <td>
+                            <input type="number" class="credit" min="1" max="10" placeholder="Credits">
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+            <button id="addSubject">+ Add Subject</button>
+
+        </div>
+
+        <button id="calculate">Calculate</button>
+
+        <div class="result">
+
+            <h2>Results</h2>
+
+            <p>SGPA : <span id="sgpa">💀</span></p>
+            <p>CGPA : <span id="cgpa">⚰️</span></p>
+            <p><span id="affirms"></span></p>
+
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
